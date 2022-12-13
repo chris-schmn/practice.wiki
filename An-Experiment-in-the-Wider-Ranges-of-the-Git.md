@@ -1,14 +1,18 @@
 # Table of Contents
-1. [Table Experimentation](#Heading-1)
+1. [Table Experimentation](#Git-the-Tables)
 2. [Owl](#pause-to-respect-the-owl)
 
-# Heading 1
+# Git the Tables
 
-|Information type|Description|
+|Information type | Description|
 ---|---
-|Concept|Use it to provide conceptual information, answering the question "What is this?"|
-|Task|Use it to provide instructional information, answering the question "How to do this?"|
-|Reference|Use it to provide additional information, such as a table with reference values, or additional information.|
+|Concept | Use it to provide conceptual information, answering the question "What is this?"|
+|Task | Use it to provide instructional information, answering the question "How to do this?"|
+|Reference | Use it to provide additional information, such as a table with reference values, or additional information.|
+
+|Left Table | Right Table|
+---|---
+|Left | Right|
 
 ## Pause to Respect the Owl
 
