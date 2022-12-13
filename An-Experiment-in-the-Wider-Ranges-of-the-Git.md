@@ -10,10 +10,6 @@
 |Task | Use it to provide instructional information, answering the question "How to do this?"|
 |Reference | Use it to provide additional information, such as a table with reference values, or additional information.|
 
-|Left Table | Right Table|
----|---
-|Left | Right|
-
 ## Pause to Respect the Owl
 
 ![](https://www.treehugger.com/thmb/-T81YGN5SnOLl4It4FwNyT4P-LA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-166152657-cb61ca0fd49e453cb4f1a60b50d281e7.jpg)
