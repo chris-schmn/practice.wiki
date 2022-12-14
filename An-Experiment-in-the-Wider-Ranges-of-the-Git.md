@@ -16,10 +16,9 @@
 
 <div align="left">
      <a href="https://www.youtube.com/watch?v=bt3X8MJgJWo">
-          <img src="https://www.youtube.com/watch?v=bt3X8MJgJWo"style="width:100%,">
+           <img src="https://img.youtube.com/vi/bt3X8MJgJWo/0.jpg" style="width:100%,">
      </a>
 </div>
-
 
 
 [Email me](mailto:chrisschmn@gmail.com)
