@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Table Experimentation](#Git-the-Tables)
 2. [Owl](#pause-to-respect-the-owl)
+3. [Graphic Test](#graphic-test)
 
 # Git the Tables
 
@@ -20,6 +21,7 @@
      </a>
 </div>
 
+### Graphic Test
 
 [Email me](mailto:chrisschmn@gmail.com)
 
