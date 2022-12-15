@@ -13,7 +13,7 @@
 
 ## Pause to Respect the Owl
 
-![](https://www.treehugger.com/thmb/-T81YGN5SnOLl4It4FwNyT4P-LA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-166152657-cb61ca0fd49e453cb4f1a60b50d281e7.jpg)
+<img src="https://www.treehugger.com/thmb/-T81YGN5SnOLl4It4FwNyT4P-LA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-166152657-cb61ca0fd49e453cb4f1a60b50d281e7.jpg" data-canonical-src="https://www.treehugger.com/thmb/-T81YGN5SnOLl4It4FwNyT4P-LA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-166152657-cb61ca0fd49e453cb4f1a60b50d281e7.jpg" width="420" height="360" />
 
 <div align="left">
      <a href="https://www.youtube.com/watch?v=bt3X8MJgJWo">
