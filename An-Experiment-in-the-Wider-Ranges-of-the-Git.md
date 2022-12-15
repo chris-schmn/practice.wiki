@@ -23,7 +23,7 @@
 
 ### Graphic Test: The Stages of an Owl Attack
 
-<img src="https://github.com/chris-schmn/practice/blob/main/Owl%20Attacks.png" data-canonical-src="https://github.com/chris-schmn/practice/blob/main/Owl%20Attacks.png" width="420" height="420" />
+<img src="https://" data-canonical-src="https://" width="420" height="420" />
 
 [Email me](mailto:chrisschmn@gmail.com)
 
