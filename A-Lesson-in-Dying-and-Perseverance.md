@@ -1,4 +1,4 @@
-<img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="550" height="260" />
+<img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="700" height="300" />
 
 # Introduction
 
