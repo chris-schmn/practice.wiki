@@ -1,4 +1,6 @@
-<img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="700" height="300" />
+<img src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" data-canonical-src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" width="500" height="350" />
+
+<img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="670" height="300" />
 
 # Introduction
 
