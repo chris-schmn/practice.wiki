@@ -17,4 +17,4 @@ There is a solid chance that if you have never experienced this type of game tha
 
 |Statement of Despair | Argument Against|
 ---|---
-|"I have restarted this game several times after not being able to kill the initial enemy" | Most of the time, the first major roadblock in a From game is not meant to be passed. It is meant to provide the first and most important lesson of these games: Death is inevitable.
+|"I have restarted this game several times after not being able to kill the introductory boss" | Most of the time, the first major roadblock in a From game is not meant to be passed. It is meant to provide the first and most important lesson of these games: Death is inevitable.
