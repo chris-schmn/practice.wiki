@@ -1,3 +1,10 @@
+<img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="550" height="260" />
+
+# Introduction
+
+Below is a helpful overview of the struggle within FromSoftware games and how to overcome what might feel to be an impossible task.
+
+
 # Death is the First Step
 
 Not every game is meant to give godlike powers that foes cannot best.  In order to get the most out of your experience, you must accept that death is an inevitability.  This is the first and most important step.
