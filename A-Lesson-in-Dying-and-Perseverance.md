@@ -9,7 +9,7 @@ Below is a helpful overview of the struggle within FromSoftware games and how to
 
 Not every game is meant to give godlike powers that foes cannot best.  In order to get the most out of your experience, you must accept that death is an inevitability.  This is the first and most important step.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-UIz1UiLz3vve40oLyvGUDUnpFw6qKzCLw&usqp=CAU)
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-UIz1UiLz3vve40oLyvGUDUnpFw6qKzCLw&usqp=CAU" data-canonical-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-UIz1UiLz3vve40oLyvGUDUnpFw6qKzCLw&usqp=CAU" width="600" height="350" />
 
 # Despair is Not an Option
 
