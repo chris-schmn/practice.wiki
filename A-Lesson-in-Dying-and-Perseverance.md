@@ -4,7 +4,7 @@ Not every game is meant to give godlike powers that foes cannot best.  In order 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-UIz1UiLz3vve40oLyvGUDUnpFw6qKzCLw&usqp=CAU)
 
-## Despair is Not an Option
+# Despair is Not an Option
 
 There is a solid chance that if you have never experienced this type of game that you will be overcome with despair, likely early on in your experience with a particular game in the FromSoft library.  Do not give in to this despair.  Below are examples of statements of despair and the counterargument against those statements to help push you through the insurmountable doubt of the moment.
 
